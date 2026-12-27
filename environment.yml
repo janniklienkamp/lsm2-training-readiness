@@ -1,0 +1,10 @@
+name: readiness
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - python-dotenv    # loads .env
+  - pip
+  - pip:
+      - garmin-connect-personal-api-python
+      - fitdecode
